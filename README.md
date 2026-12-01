@@ -118,7 +118,7 @@ Overall, my most recent contributions (besides my own repos) have gone to [@idea
 | Repository | Stars | Repository | Stars |
 |------------|-------|------------|-------|
 |  [futjesus/futjesus-hub](https://github.com/futjesus/futjesus-hub)  |  1 ⭐  |  [blackhol214/rectangulo-verde](https://github.com/blackhol214/rectangulo-verde)  |  1 ⭐  |
-|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  84.9K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  144.5K ⭐  |
+|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  85.1K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  144.5K ⭐  |
 |  [nschurmann/hola-ai](https://github.com/nschurmann/hola-ai)  |  277 ⭐  |  [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)  |  24.2K ⭐  |
 |  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  8 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  289.2K ⭐  |
 |  [k0sproject/k0s](https://github.com/k0sproject/k0s)  |  6.6K ⭐  |  [video-db/call.md](https://github.com/video-db/call.md)  |  2.7K ⭐  |
@@ -128,7 +128,7 @@ Overall, my most recent contributions (besides my own repos) have gone to [@idea
 |  [xerj-org/xerj](https://github.com/xerj-org/xerj)  |  22.10K ⭐  |  [douglasmakey/poc-rust-https-sn...](https://github.com/douglasmakey/poc-rust-https-sniffer)  |  17 ⭐  |
 |  [M4ss1ck/maibuk](https://github.com/M4ss1ck/maibuk)  |  9 ⭐  |  [douglasmakey/send-file-over-tc...](https://github.com/douglasmakey/send-file-over-tcp-demo)  |  14 ⭐  |
 
-<sup><sub>Last updated: November 30, 2026 at 15:09:38 EST. The content here updates twice daily or when manually triggered.</sup></sub>
+<sup><sub>Last updated: November 30, 2026 at 19:36:32 EST. The content here updates twice daily or when manually triggered.</sup></sub>
 
 ---
 
