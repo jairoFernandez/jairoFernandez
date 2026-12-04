@@ -76,6 +76,11 @@ Here are my favorite builds 👇
 *(Some content might be written in Spanish)*
 
 
+* [Haz Knock tuyo: temas, modo claro, idioma y menú](https://dev.to/jairofernandez/haz-knock-tuyo-temas-modo-claro-idioma-y-menu-l1g?ref=github-profile) *(published on December 04, 2026)*
+* [Notas seguras y portables en Knock: secretos, cifrado y exportación](https://dev.to/jairofernandez/notas-seguras-y-portables-en-knock-secretos-cifrado-y-exportacion-1iab?ref=github-profile) *(published on December 04, 2026)*
+* [Notas con imágenes, tablas y formato en Knock](https://dev.to/jairofernandez/notas-con-imagenes-tablas-y-formato-en-knock-5hco?ref=github-profile) *(published on December 04, 2026)*
+* [Knock como memoria compartida para tus agentes de IA](https://dev.to/jairofernandez/knock-como-memoria-compartida-para-tus-agentes-de-ia-42no?ref=github-profile) *(published on December 04, 2026)*
+* [Tus notas como grafo de conocimiento en Knock](https://dev.to/jairofernandez/tus-notas-como-grafo-de-conocimiento-en-knock-5gi8?ref=github-profile) *(published on December 04, 2026)*
 * [Kubiverse: Explore Your Kubernetes Cluster as a Voxel World](https://dev.to/jairofernandez/kubiverse-explore-your-kubernetes-cluster-as-a-voxel-world-me5?ref=github-profile) *(published on September 29, 2026)*
 * [Two Real VS Code Extensions, Built with vsceasy (and What Each Feature Does)](https://dev.to/jairofernandez/two-real-vs-code-extensions-built-with-vsceasy-and-what-each-feature-does-3opc?ref=github-profile) *(published on September 27, 2026)*
 * [AI fatigue?](https://dev.to/jairofernandez/ai-fatigue-gg2?ref=github-profile) *(published on July 01, 2026)*
@@ -83,11 +88,6 @@ Here are my favorite builds 👇
 * [Knock a new alternative to Insomnia, postman and more...](https://dev.to/jairofernandez/knock-a-new-alternative-to-insomnia-postman-and-more-1nf9?ref=github-profile) *(published on May 18, 2026)*
 * [🚀 FNPM Just Became Invisible (In the Good Way): Transparent Alias, Better Tests & a Smoother Experience](https://dev.to/jairofernandez/fnpm-just-became-invisible-in-the-good-way-transparent-alias-better-tests-a-smoother-2af?ref=github-profile) *(published on November 14, 2025)*
 * [FNPM: The Package Manager Drama Ends Here 🚀](https://dev.to/jairofernandez/fnpm-the-package-manager-drama-ends-here-4i0f?ref=github-profile) *(published on February 13, 2025)*
-* [The sad story of node update!](https://dev.to/jairofernandez/the-sad-story-of-node-update-21gd?ref=github-profile) *(published on August 14, 2024)*
-* [Docker is destroying my machine! 💥](https://dev.to/jairofernandez/docker-is-destroying-my-machine-53p4?ref=github-profile) *(published on July 26, 2024)*
-* [CLI Maker: More Than We See](https://dev.to/jairofernandez/-cli-maker-more-than-we-see-3gk4?ref=github-profile) *(published on July 24, 2024)*
-* [Create a simple CLI, a mess](https://dev.to/jairofernandez/create-a-simple-cli-a-mess-2g7j?ref=github-profile) *(published on July 20, 2024)*
-* [Has tu README realmente útil](https://dev.to/jairofernandez/has-tu-readme-realmente-util-49ea?ref=github-profile) *(published on May 30, 2024)*
 
 ... And several additional articles are available [on my blog](https://dev.to/jairofernandez/). Check it out!
 ### ✍️ Recent Public Contributions
@@ -119,16 +119,16 @@ Overall, my most recent contributions (besides my own repos) have gone to [@algo
 |------------|-------|------------|-------|
 |  [blackhol214/color-dragons](https://github.com/blackhol214/color-dragons)  |  1 ⭐  |  [M4ss1ck/maibuk](https://github.com/M4ss1ck/maibuk)  |  9 ⭐  |
 |  [futjesus/futjesus-hub](https://github.com/futjesus/futjesus-hub)  |  1 ⭐  |  [blackhol214/rectangulo-verde](https://github.com/blackhol214/rectangulo-verde)  |  1 ⭐  |
-|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  88.5K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  144.8K ⭐  |
+|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  88.7K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  144.8K ⭐  |
 |  [nschurmann/hola-ai](https://github.com/nschurmann/hola-ai)  |  280 ⭐  |  [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)  |  24.3K ⭐  |
-|  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  8 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  290.6K ⭐  |
+|  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  8 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  290.7K ⭐  |
 |  [k0sproject/k0s](https://github.com/k0sproject/k0s)  |  6.6K ⭐  |  [video-db/call.md](https://github.com/video-db/call.md)  |  2.7K ⭐  |
 |  [darkshiftio/infrared-gitops-te...](https://github.com/darkshiftio/infrared-gitops-template)  |  1 ⭐  |  [31qk/se](https://github.com/31qk/se)  |  29 ⭐  |
 |  [darkshiftio/infrared-chart](https://github.com/darkshiftio/infrared-chart)  |  1 ⭐  |  [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)  |  29.1K ⭐  |
 |  [terranvigil/yah264](https://github.com/terranvigil/yah264)  |  9 ⭐  |  [ideascoldigital/cli-maker](https://github.com/ideascoldigital/cli-maker)  |  5 ⭐  |
 |  [xerj-org/xerj](https://github.com/xerj-org/xerj)  |  23.6K ⭐  |  [douglasmakey/poc-rust-https-sn...](https://github.com/douglasmakey/poc-rust-https-sniffer)  |  17 ⭐  |
 
-<sup><sub>Last updated: December 03, 2026 at 19:36:39 EST. The content here updates twice daily or when manually triggered.</sup></sub>
+<sup><sub>Last updated: December 03, 2026 at 23:09:28 EST. The content here updates twice daily or when manually triggered.</sup></sub>
 
 ---
 
