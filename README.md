@@ -119,16 +119,16 @@ Overall, my most recent contributions (besides my own repos) have gone to [@idea
 |------------|-------|------------|-------|
 |  [blackhol214/color-dragons](https://github.com/blackhol214/color-dragons)  |  1 ⭐  |  [M4ss1ck/maibuk](https://github.com/M4ss1ck/maibuk)  |  9 ⭐  |
 |  [futjesus/futjesus-hub](https://github.com/futjesus/futjesus-hub)  |  1 ⭐  |  [blackhol214/rectangulo-verde](https://github.com/blackhol214/rectangulo-verde)  |  1 ⭐  |
-|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  91.2K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  144.10K ⭐  |
+|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  91.4K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  144.10K ⭐  |
 |  [nschurmann/hola-ai](https://github.com/nschurmann/hola-ai)  |  283 ⭐  |  [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)  |  24.4K ⭐  |
-|  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  8 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  291.6K ⭐  |
+|  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  8 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  291.7K ⭐  |
 |  [k0sproject/k0s](https://github.com/k0sproject/k0s)  |  6.6K ⭐  |  [video-db/call.md](https://github.com/video-db/call.md)  |  2.7K ⭐  |
 |  [darkshiftio/infrared-gitops-te...](https://github.com/darkshiftio/infrared-gitops-template)  |  1 ⭐  |  [31qk/se](https://github.com/31qk/se)  |  29 ⭐  |
 |  [darkshiftio/infrared-chart](https://github.com/darkshiftio/infrared-chart)  |  1 ⭐  |  [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)  |  29.1K ⭐  |
 |  [terranvigil/yah264](https://github.com/terranvigil/yah264)  |  9 ⭐  |  [ideascoldigital/cli-maker](https://github.com/ideascoldigital/cli-maker)  |  5 ⭐  |
 |  [xerj-org/xerj](https://github.com/xerj-org/xerj)  |  25.1K ⭐  |  [douglasmakey/poc-rust-https-sn...](https://github.com/douglasmakey/poc-rust-https-sniffer)  |  17 ⭐  |
 
-<sup><sub>Last updated: December 06, 2026 at 19:26:56 EST. The content here updates twice daily or when manually triggered.</sup></sub>
+<sup><sub>Last updated: December 06, 2026 at 23:12:28 EST. The content here updates twice daily or when manually triggered.</sup></sub>
 
 ---
 
