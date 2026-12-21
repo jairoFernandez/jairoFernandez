@@ -108,7 +108,7 @@ Here are my favorite builds 👇
 | [#62: fix(web): bots work on a phone, and the chat composer survives the keyboard](https://github.com/ideascoldigital/nexus/pull/62) | [`nexus`](https://github.com/ideascoldigital/nexus) | <picture><source media="(prefers-color-scheme: dark)" srcset="https://diff-counter.patrickdap.dev/?add=176&del=38&height=18"><source media="(prefers-color-scheme: light)" srcset="https://diff-counter.patrickdap.dev/?add=176&del=38&height=18"><img src="https://diff-counter.patrickdap.dev/?add=176&del=38&height=18" alt="+176 -38"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickdappollonio/patrickdappollonio/refs/heads/main/images/statuses/github-merged.png" width="12" height="12"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/patrickdappollonio/patrickdappollonio/refs/heads/main/images/statuses/github-merged.png" width="12" height="12"><img src="https://raw.githubusercontent.com/patrickdappollonio/patrickdappollonio/refs/heads/main/images/statuses/github-merged.png" width="12" height="12" alt="merged"></picture> merged |
 
 
-Overall, my most recent contributions (besides my own repos) have gone to [@konstructio](https://github.com/konstructio) and [@ideascoldigital](https://github.com/ideascoldigital).
+Overall, my most recent contributions (besides my own repos) have gone to [@ideascoldigital](https://github.com/ideascoldigital) and [@konstructio](https://github.com/konstructio).
 
 
 ### ⭐ New third-party projects I'm keeping an eye on
@@ -117,18 +117,18 @@ Overall, my most recent contributions (besides my own repos) have gone to [@kons
 
 | Repository | Stars | Repository | Stars |
 |------------|-------|------------|-------|
-|  [ideascoldigital/nexus](https://github.com/ideascoldigital/nexus)  |  2 ⭐  |  [xerj-org/xerj](https://github.com/xerj-org/xerj)  |  27.9K ⭐  |
+|  [ideascoldigital/nexus](https://github.com/ideascoldigital/nexus)  |  2 ⭐  |  [xerj-org/xerj](https://github.com/xerj-org/xerj)  |  28K ⭐  |
 |  [blackhol214/color-dragons](https://github.com/blackhol214/color-dragons)  |  1 ⭐  |  [M4ss1ck/maibuk](https://github.com/M4ss1ck/maibuk)  |  9 ⭐  |
 |  [futjesus/futjesus-hub](https://github.com/futjesus/futjesus-hub)  |  1 ⭐  |  [blackhol214/rectangulo-verde](https://github.com/blackhol214/rectangulo-verde)  |  1 ⭐  |
-|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  106.8K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  146.2K ⭐  |
+|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  107.4K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  146.2K ⭐  |
 |  [nschurmann/hola-ai](https://github.com/nschurmann/hola-ai)  |  299 ⭐  |  [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)  |  24.6K ⭐  |
-|  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  8 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  298K ⭐  |
+|  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  8 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  298.3K ⭐  |
 |  [k0sproject/k0s](https://github.com/k0sproject/k0s)  |  6.6K ⭐  |  [video-db/call.md](https://github.com/video-db/call.md)  |  2.7K ⭐  |
 |  [darkshiftio/infrared-gitops-te...](https://github.com/darkshiftio/infrared-gitops-template)  |  1 ⭐  |  [31qk/se](https://github.com/31qk/se)  |  29 ⭐  |
 |  [darkshiftio/infrared-chart](https://github.com/darkshiftio/infrared-chart)  |  1 ⭐  |  [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)  |  29.3K ⭐  |
 |  [terranvigil/yah264](https://github.com/terranvigil/yah264)  |  11 ⭐  |  [ideascoldigital/cli-maker](https://github.com/ideascoldigital/cli-maker)  |  5 ⭐  |
 
-<sup><sub>Last updated: December 20, 2026 at 23:43:13 EST. The content here updates twice daily or when manually triggered.</sup></sub>
+<sup><sub>Last updated: December 21, 2026 at 12:41:20 EST. The content here updates twice daily or when manually triggered.</sup></sub>
 
 ---
 
