@@ -120,15 +120,15 @@ Overall, my most recent contributions (besides my own repos) have gone to [@idea
 |  [ideascoldigital/nexus](https://github.com/ideascoldigital/nexus)  |  3 ⭐  |  [xerj-org/xerj](https://github.com/xerj-org/xerj)  |  28.1K ⭐  |
 |  [blackhol214/color-dragons](https://github.com/blackhol214/color-dragons)  |  1 ⭐  |  [M4ss1ck/maibuk](https://github.com/M4ss1ck/maibuk)  |  9 ⭐  |
 |  [futjesus/futjesus-hub](https://github.com/futjesus/futjesus-hub)  |  1 ⭐  |  [blackhol214/rectangulo-verde](https://github.com/blackhol214/rectangulo-verde)  |  1 ⭐  |
-|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  119.4K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  146.8K ⭐  |
-|  [nschurmann/hola-ai](https://github.com/nschurmann/hola-ai)  |  315 ⭐  |  [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)  |  24.7K ⭐  |
+|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  119.6K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  146.8K ⭐  |
+|  [nschurmann/hola-ai](https://github.com/nschurmann/hola-ai)  |  317 ⭐  |  [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)  |  24.7K ⭐  |
 |  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  9 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  303.4K ⭐  |
 |  [k0sproject/k0s](https://github.com/k0sproject/k0s)  |  6.7K ⭐  |  [video-db/call.md](https://github.com/video-db/call.md)  |  2.7K ⭐  |
 |  [darkshiftio/infrared-gitops-te...](https://github.com/darkshiftio/infrared-gitops-template)  |  1 ⭐  |  [31qk/se](https://github.com/31qk/se)  |  29 ⭐  |
 |  [darkshiftio/infrared-chart](https://github.com/darkshiftio/infrared-chart)  |  1 ⭐  |  [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)  |  29.4K ⭐  |
 |  [terranvigil/yah264](https://github.com/terranvigil/yah264)  |  11 ⭐  |  [ideascoldigital/cli-maker](https://github.com/ideascoldigital/cli-maker)  |  5 ⭐  |
 
-<sup><sub>Last updated: December 31, 2026 at 15:08:20 EST. The content here updates twice daily or when manually triggered.</sup></sub>
+<sup><sub>Last updated: December 31, 2026 at 19:25:15 EST. The content here updates twice daily or when manually triggered.</sup></sub>
 
 ---
 
