@@ -120,15 +120,15 @@ Overall, my most recent contributions (besides my own repos) have gone to [@idea
 |  [ideascoldigital/nexus](https://github.com/ideascoldigital/nexus)  |  3 ⭐  |  [xerj-org/xerj](https://github.com/xerj-org/xerj)  |  27.9K ⭐  |
 |  [blackhol214/color-dragons](https://github.com/blackhol214/color-dragons)  |  1 ⭐  |  [M4ss1ck/maibuk](https://github.com/M4ss1ck/maibuk)  |  9 ⭐  |
 |  [futjesus/futjesus-hub](https://github.com/futjesus/futjesus-hub)  |  1 ⭐  |  [blackhol214/rectangulo-verde](https://github.com/blackhol214/rectangulo-verde)  |  1 ⭐  |
-|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  120.8K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  146.8K ⭐  |
-|  [nschurmann/hola-ai](https://github.com/nschurmann/hola-ai)  |  320 ⭐  |  [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)  |  24.7K ⭐  |
-|  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  9 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  303.9K ⭐  |
+|  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)  |  120.10K ⭐  |  [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)  |  146.8K ⭐  |
+|  [nschurmann/hola-ai](https://github.com/nschurmann/hola-ai)  |  322 ⭐  |  [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)  |  24.7K ⭐  |
+|  [gubernator-org/gubernator](https://github.com/gubernator-org/gubernator)  |  9 ⭐  |  [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)  |  303.10K ⭐  |
 |  [k0sproject/k0s](https://github.com/k0sproject/k0s)  |  6.7K ⭐  |  [video-db/call.md](https://github.com/video-db/call.md)  |  2.8K ⭐  |
 |  [darkshiftio/infrared-gitops-te...](https://github.com/darkshiftio/infrared-gitops-template)  |  1 ⭐  |  [31qk/se](https://github.com/31qk/se)  |  29 ⭐  |
 |  [darkshiftio/infrared-chart](https://github.com/darkshiftio/infrared-chart)  |  1 ⭐  |  [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)  |  29.4K ⭐  |
 |  [terranvigil/yah264](https://github.com/terranvigil/yah264)  |  11 ⭐  |  [ideascoldigital/cli-maker](https://github.com/ideascoldigital/cli-maker)  |  5 ⭐  |
 
-<sup><sub>Last updated: January 02, 2027 at 03:10:23 EST. The content here updates twice daily or when manually triggered.</sup></sub>
+<sup><sub>Last updated: January 02, 2027 at 07:10:42 EST. The content here updates twice daily or when manually triggered.</sup></sub>
 
 ---
 
